@@ -46,6 +46,12 @@ img {
   max-height: 200px;
   width: 100%;
   user-select: none;
+  object-fit:cover;
+
+  
+}
+.cover{
+  object-position: top-center;
 }
 
 .paper.heart::after {
